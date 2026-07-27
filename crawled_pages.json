@@ -1,0 +1,906 @@
+[
+  {
+    "url": "https://www.microsoft.com/en-us/about",
+    "title": "Our Mission and Values | About Microsoft"
+  },
+  {
+    "url": "https://www.microsoft.com/licensing/",
+    "title": "Home | Microsoft Licensing Resources"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/privacy?icid=DSM_Footer_Company_Privacy",
+    "title": "Privacy"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/sitemap1.aspx",
+    "title": "Microsoft.com Site Map"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/microsoft-products-and-apps",
+    "title": "Explore Microsoft apps, products, and devices – AI apps, cloud security, and more | Microsoft"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/ai?icid=DSM_All_AI",
+    "title": "Microsoft AI - Business Solutions and Tools"
+  },
+  {
+    "url": "https://www.microsoft.com/software-development-companies/offers-benefits/isv-success?icid=DSM_All_SupportAIMarketplace&ocid=cmm3atxvn98",
+    "title": "ISV Success | Software Development Companies"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/download",
+    "title": "Download Drivers & Updates for Microsoft, Windows and more - Microsoft Download Center"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/research",
+    "title": "Microsoft Research – Emerging Technology, Computer, & Software Research"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/microsoft-copilot/organizations?icid=DSM_Footer_CopilotOrganizations",
+    "title": "Microsoft Copilot | AI Tools for Organizations"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/dynamics-365",
+    "title": "Agentic CRM and ERP Solutions | Microsoft Dynamics 365"
+  },
+  {
+    "url": "https://www.microsoft.com/surface/devices/surface-laptop",
+    "title": "Surface Laptop 8th Edition (13-inch, 13.8-inch, 15-inch) touchscreen laptop | Microsoft Surface"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/accessibility",
+    "title": "Accessibility Technology & Tools | Microsoft Accessibility"
+  },
+  {
+    "url": "https://www.microsoft.com/rewards",
+    "title": "About – Microsoft Rewards"
+  },
+  {
+    "url": "https://www.microsoft.com/surface",
+    "title": "Microsoft Surface: Laptops, Tablets &amp; Computers | Microsoft Surface"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/diversity",
+    "title": "Microsoft Global Diversity and Inclusion | Microsoft"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/corporate-responsibility/sustainability?icid=DSM_Footer_Sustainability",
+    "title": "Sustainability | Microsoft"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/education",
+    "title": "Education Technology Solutions with AI | Microsoft Education"
+  },
+  {
+    "url": "https://www.microsoft.com/microsoft-cloud",
+    "title": "Microsoft AI - Business Solutions and Tools"
+  },
+  {
+    "url": "https://www.microsoft.com/education/how-to-buy",
+    "title": "How to Buy Microsoft for Education | Microsoft Education"
+  },
+  {
+    "url": "https://www.microsoft.com/surface/devices/surface-pro",
+    "title": "Surface Pro 12th Edition (12-inch, 13-inch) 2-in-1 laptop tablet | Microsoft Surface"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals?form=MY02PT&OCID=GE_web_Copilot_Free_868g3t5nj",
+    "title": "Enjoy an AI Assistant Anywhere with Copilot for PC, Mac, Mobile, and more | Microsoft Copilot"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/education/ai-in-education",
+    "title": "Microsoft 365 AI Education Tools | Microsoft Education"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/about/office-locations",
+    "title": "Microsoft Office Locations | About Microsoft"
+  },
+  {
+    "url": "https://www.microsoft.com/about",
+    "title": "Our Mission and Values | About Microsoft"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/education/products/teams",
+    "title": "Microsoft Teams for Schools and Students | Microsoft Education"
+  },
+  {
+    "url": "https://www.microsoft.com/investor",
+    "title": "Home Page - Microsoft Investor Relations"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/ai?icid=DSM_Footer_AI",
+    "title": "Microsoft AI - Business Solutions and Tools"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/surface/devices/surface-rtx-spark-dev-box?icid=DSM_Footer_WhatsNew_SurfaceRTXSparkDevBox",
+    "title": "Surface RTX Spark Dev Box: The new dev box | Microsoft Surface"
+  },
+  {
+    "url": "https://www.microsoft.com/software-development-companies/offers-benefits/isv-success?icid=DSM_Footer_SupportAIMarketplace&ocid=cmm3atxvn98",
+    "title": "ISV Success | Software Development Companies"
+  },
+  {
+    "url": "https://www.microsoft.com/investor/default.aspx",
+    "title": "Home Page - Microsoft Investor Relations"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/windows/apps-for-windows?icid=DSM_Footer_WhatsNew_Windows11apps",
+    "title": "Find the Best Apps for Windows | Microsoft Windows"
+  },
+  {
+    "url": "https://www.microsoft.com/software-development-companies?icid=DSM_All_SoftwareCompanies&ocid=cmm3atxvn98",
+    "title": "AI & Tools for Software Companies | Software Development Companies"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/worldwide.aspx",
+    "title": "Microsoft Worldwide Sites"
+  },
+  {
+    "url": "https://www.microsoft.com/software-development-companies?icid=DSM_Footer_SoftwareCompanies&ocid=cmm3atxvn98",
+    "title": "AI & Tools for Software Companies | Software Development Companies"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/sovereignty?icid=DSM_More_Sovereignty",
+    "title": "Discover Microsoft Sovereign Cloud | Microsoft"
+  },
+  {
+    "url": "https://www.microsoft.com/ai",
+    "title": "Microsoft AI - Business Solutions and Tools"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/about/locale",
+    "title": "Microsoft Change locale"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/education/devices/overview",
+    "title": "Computers and Laptops for Schools | Microsoft Education"
+  },
+  {
+    "url": "https://www.microsoft.com/edge",
+    "title": "Get to Know Microsoft Edge"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/security",
+    "title": "Cloud Security Solutions | Microsoft Security"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/microsoft-copilot/learn",
+    "title": "Copilot: Your AI Assistant for PC, Mac, Mobile, and more | Microsoft Copilot | India"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/windows/",
+    "title": "Experience the Windows difference with Windows 11 OS, Laptops, PCs & Apps | Microsoft Windows"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/diversity/default?icid=DSM_Footer_Company_Diversity",
+    "title": "Microsoft Global Diversity and Inclusion | Microsoft"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/surface/devices/surface-laptop-ultra?icid=DSM_Footer_WhatsNew_SurfaceLaptopUltra",
+    "title": "Surface Laptop Ultra: The new performance Surface Laptop | Microsoft Surface"
+  },
+  {
+    "url": "https://www.microsoft.com",
+    "title": "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/microsoft-cloud",
+    "title": "Microsoft AI - Business Solutions and Tools"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/legal/compliance/recycling",
+    "title": "End-of-life management and recycling | Microsoft Legal"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/sitemap",
+    "title": "Microsoft.com Site Map"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/microsoft-365-copilot?icid=DSM_Footer_Microsoft365Copilot",
+    "title": "Microsoft 365 Copilot | AI Productivity Tools for Work"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/corporate-responsibility",
+    "title": "Microsoft Corporate Social Responsibility | Microsoft CSR"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/power-platform",
+    "title": "AI-Powered Development Tools | Microsoft Power Platform"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/windows-365",
+    "title": "Meet Windows 365 Cloud PC | Windows 365"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/corporate-responsibility/reports-hub",
+    "title": "Reports Hub | Microsoft CSR"
+  },
+  {
+    "url": "https://www.microsoft.com/microsoft-products-and-apps",
+    "title": "Explore Microsoft Products, Apps & Devices | Microsoft"
+  },
+  {
+    "url": "https://www.microsoft.com/licensing/docs/view/Licensing-Briefs",
+    "title": "Licensing Documents"
+  },
+  {
+    "url": "https://www.microsoft.com/Licensing/licensing-programs/isv-program",
+    "title": "Licensing Options for software development companies | Microsoft Volume Licensing"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/research/",
+    "title": "Microsoft Research – Emerging Technology, Computer, & Software Research"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/licensing/news/buying-and-managing-MCA",
+    "title": "How to buy and manage your MCA | Microsoft Licensing Resources"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/industry/government",
+    "title": "Government Solutions | Microsoft AI"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/Licensing/how-to-buy/microsoft-customer-agreement",
+    "title": "Microsoft Customer Agreement | Microsoft Licensing"
+  },
+  {
+    "url": "https://www.microsoft.com/Licensing/servicecenter",
+    "title": "Volume Licensing Service Center"
+  },
+  {
+    "url": "https://www.microsoft.com/software-development-companies?icid=DSM_AllCommercial_SoftwareCompanies&ocid=cmm3c8ee9bs",
+    "title": "AI & Tools for Software Companies | Software Development Companies"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/licensing/news",
+    "title": "Licensing News | Microsoft Licensing Resources"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/industry/manufacturing/microsoft-cloud-for-manufacturing",
+    "title": "Microsoft for Manufacturing | Microsoft AI"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/licensing/news/Update-to-external-users-2024",
+    "title": "New definition of \"External Users\" | Microsoft Licensing Resources"
+  },
+  {
+    "url": "https://www.microsoft.com/licensing/licensing-programs/software-assurance-learn-more",
+    "title": "Software Assurance Resources | Microsoft Licensing Resources"
+  },
+  {
+    "url": "https://www.microsoft.com/trademarks",
+    "title": "Trademark and Brand Guidelines | Microsoft Legal"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/industry/financial-services/banking",
+    "title": "Banking Solutions-Cloud Financial Services | Microsoft AI"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/Licensing/licensing-programs/select",
+    "title": "Select Plus Retirement | Microsoft Volume Licensing"
+  },
+  {
+    "url": "https://www.microsoft.com/Licensing/licensing-programs/select",
+    "title": "Select Plus Retirement | Microsoft Volume Licensing"
+  },
+  {
+    "url": "https://www.microsoft.com/Licensing/licensing-programs/open-license",
+    "title": "Microsoft Open Programs | Microsoft Volume Licensing"
+  },
+  {
+    "url": "https://www.microsoft.com/education/students",
+    "title": "Free Technology &amp; Software for Students (Microsoft Office, Microsoft 365, Word, Excel) | Microsoft Education"
+  },
+  {
+    "url": "https://www.microsoft.com/licensing/existing-customer/business-center-training-and-resources",
+    "title": "Business Center Training & Resources | Microsoft Volume Licensing"
+  },
+  {
+    "url": "https://www.microsoft.com/",
+    "title": "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps"
+  },
+  {
+    "url": "https://www.microsoft.com/licensing/product-licensing/system-center",
+    "title": "Microsoft System Center | Microsoft Licensing Resources"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/licensing/news/new-commerce-for-CSP-customers",
+    "title": "Accelerate your business with new commerce | Microsoft Licensing Resources"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/licensing/news/Microsoft365-Teams-2025",
+    "title": "Update to Microsoft 365 and Teams Licensing | Microsoft Licensing Resources"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/licensing/",
+    "title": "Home | Microsoft Licensing Resources"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/licensing/news/power-bi-premium-sku-retirement",
+    "title": "Important update to Power BI Premium licensing | Microsoft Licensing Resources"
+  },
+  {
+    "url": "https://www.microsoft.com/licensing/licensing-programs/software-assurance-getting-started",
+    "title": "Getting Software Assurance | Microsoft Licensing Resources"
+  },
+  {
+    "url": "https://www.microsoft.com/Licensing/product-licensing/windows",
+    "title": "Microsoft Windows  | Microsoft Licensing Resources"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/mixed-reality/windows-mixed-reality",
+    "title": "Windows Mixed Reality VR | Microsoft Learn"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/industry/health/microsoft-cloud-for-healthcare",
+    "title": "Microsoft for Healthcare | Microsoft AI"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/hololens",
+    "title": "Microsoft HoloLens | Microsoft Learn"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/corporate-responsibility/sustainability?icid=DSM_AllCommercial_Sustainability",
+    "title": "Sustainability | Microsoft"
+  },
+  {
+    "url": "https://www.microsoft.com/licensing/docs",
+    "title": "Licensing Documents"
+  },
+  {
+    "url": "https://www.microsoft.com/licensing/licensing-programs/software-assurance-by-benefits",
+    "title": "Software Assurance by Benefit | Microsoft Volume Licensing"
+  },
+  {
+    "url": "https://www.microsoft.com/Licensing/licensing-programs/enterprise",
+    "title": "Enterprise Agreement | Microsoft Volume Licensing"
+  },
+  {
+    "url": "https://www.microsoft.com/Licensing/existing-customer/activation-centers",
+    "title": "Volume License Key Phone Numbers | Microsoft Volume Licensing"
+  },
+  {
+    "url": "https://www.microsoft.com/Licensing/licensing-programs/software-assurance-default",
+    "title": "Microsoft Software Assurance | Microsoft Volume Licensing"
+  },
+  {
+    "url": "https://www.microsoft.com/Licensing/product-licensing/azure",
+    "title": "Microsoft Azure | Microsoft Licensing Resources"
+  },
+  {
+    "url": "https://www.microsoft.com/Licensing/how-to-buy/microsoft-customer-agreement",
+    "title": "Microsoft Customer Agreement | Microsoft Licensing"
+  },
+  {
+    "url": "https://www.microsoft.com/Licensing/existing-customer/fulfillment",
+    "title": "Fulfillment | Microsoft Volume Licensing"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/ai?icid=DSM_AllCommercial_AI",
+    "title": "Microsoft AI - Business Solutions and Tools"
+  },
+  {
+    "url": "https://www.microsoft.com/licensing/docs/view/Licensing-Use-Rights",
+    "title": "Licensing Documents"
+  },
+  {
+    "url": "https://www.microsoft.com/Licensing/MPSA",
+    "title": "Microsoft Products & Services Agreement | Microsoft Volume Licensing"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/events",
+    "title": "Microsoft Events, Webinars, and Conferences"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/industry/consumer-goods",
+    "title": "Consumer Goods Solutions and CPG Technologies | Microsoft AI"
+  },
+  {
+    "url": "https://www.microsoft.com/licensing/product-licensing/windows-server",
+    "title": "Microsoft Windows Server | Microsoft Licensing Resources"
+  },
+  {
+    "url": "https://www.microsoft.com/licensing/product-licensing/office",
+    "title": "Microsoft Office | Microsoft Volume Licensing"
+  },
+  {
+    "url": "https://www.microsoft.com/Licensing/existing-customer/existing-customers",
+    "title": "Tools & Resources | Microsoft Volume Licensing"
+  },
+  {
+    "url": "https://www.microsoft.com/licensing/product-licensing/windows-365",
+    "title": "Microsoft Windows 365 | Microsoft Licensing Resources"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/Licensing",
+    "title": "Home | Microsoft Licensing Resources"
+  },
+  {
+    "url": "https://www.microsoft.com/Licensing/product-licensing/dynamics365",
+    "title": "Microsoft Dynamics 365 | Microsoft Licensing Resources"
+  },
+  {
+    "url": "https://www.microsoft.com/Licensing/licensing-programs/spla-program",
+    "title": "Licensing Options: Service Providers | Microsoft Volume Licensing"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/Licensing/licensing-programs/open-license",
+    "title": "Microsoft Open Programs | Microsoft Volume Licensing"
+  },
+  {
+    "url": "https://www.microsoft.com/licensing/servicecenter",
+    "title": "Volume Licensing Service Center"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/licensing/licensing-programs/enterprise",
+    "title": "Enterprise Agreement | Microsoft Volume Licensing"
+  },
+  {
+    "url": "https://www.microsoft.com/Licensing/existing-customer/vlsc-training-and-resources",
+    "title": "VLSC Training & Resources | Microsoft Volume Licensing"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/microsoft-viva",
+    "title": "Employee Experience and Engagement | Microsoft Viva"
+  },
+  {
+    "url": "https://www.microsoft.com/licensing/licensing-programs/licensing-for-industries",
+    "title": "Licensing Options for Industries | Microsoft Volume Licensing"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/Licensing/worldwide",
+    "title": "Worldwide Sites | Microsoft Volume Licensing"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/industry/automotive",
+    "title": "Automotive, mobility, and transportation solutions | Microsoft AI"
+  },
+  {
+    "url": "https://www.microsoft.com/Licensing/product-licensing/sql-server",
+    "title": "Microsoft SQL Server | Microsoft Licensing Resources"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/licensing/news/Microsoft365-Teams-WW",
+    "title": "Realigning global licensing for Microsoft 365 | Microsoft Licensing Resources"
+  },
+  {
+    "url": "https://www.microsoft.com/licensing/docs/view/Licensing-Programs",
+    "title": "Licensing Documents"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/licensing/product-licensing/power-platform",
+    "title": "Microsoft Power Platform | Microsoft Licensing Resources"
+  },
+  {
+    "url": "https://www.microsoft.com/corporate-responsibility",
+    "title": "Microsoft Corporate Social Responsibility | Microsoft CSR"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/ai?icid=DSM_Sitemap_Solutions_AI",
+    "title": "Microsoft AI - Business Solutions and Tools"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/licensing",
+    "title": "Home | Microsoft Licensing Resources"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/security/blog/",
+    "title": "Microsoft Security Blog"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/surface/devices/compare-devices",
+    "title": "Compare Surface models | Microsoft Surface"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/windows/get-windows-11",
+    "title": "How to Get Windows 11 for Your Compatible PC | Microsoft"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/edge/learning-center",
+    "title": "Do More with Edge | Microsoft Edge"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/microsoft-365/visio",
+    "title": "Microsoft Visio: Diagramming & Flowcharts | Microsoft 365"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/dynamics-365/blog/",
+    "title": "Dynamics 365 Blog | Modernizing Business with Cloud and AI"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/education/blog/",
+    "title": "Microsoft Education Blog"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/insidetrack",
+    "title": "Home Page - How Microsoft does IT"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/windows/windows-11-pc-gaming",
+    "title": "Gaming on Windows 11: Windows Gaming PC & Laptops | Microsoft Windows"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/customers",
+    "title": "Customer Success Stories | Microsoft"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/sql-server/blog/",
+    "title": "Microsoft SQL Server Blog | News and Best Practices"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/power-platform/products/power-bi",
+    "title": "Power BI - Data Visualization | Microsoft Power Platform"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/ai/responsible-ai",
+    "title": "Responsible AI: Ethical policies and practices | Microsoft AI"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/microsoft-365/blog/",
+    "title": "Microsoft 365 Blog | Latest Product Updates and Insights"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/surface",
+    "title": "Microsoft Surface: Laptops, Tablets & Computers | Microsoft Surface"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/windows/end-of-support",
+    "title": "End of support for Windows 10, Windows 8.1, and Windows 7 | Microsoft Windows"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/sql-server",
+    "title": "Microsoft SQL Server"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/windowsinsider/",
+    "title": "Join Windows Insider – Get early access to Windows 11 features & updates"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/surface/buy",
+    "title": "Get your Surface direct from Microsoft or Find a Retailer – Microsoft Surface"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/locale",
+    "title": "Microsoft - Choose Your Country & Language"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/surface/devices/surface-laptop",
+    "title": "Surface Laptop 8th Edition (13\", 13.8\", 15\") touchscreen laptop | Microsoft Surface"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/windows/business/devices",
+    "title": "Windows Business Devices: Laptops, 2-in-1s, and Computers | Microsoft"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/windows/learning-center",
+    "title": "Windows Learning Center | Microsoft Windows"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/edge",
+    "title": "Get to Know Microsoft Edge"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/ai/government",
+    "title": "Government Solutions | Microsoft AI"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/ai/media-entertainment",
+    "title": "Media and Entertainment Solutions | Microsoft AI"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/industry/blog/",
+    "title": "The Microsoft Cloud Blog | Build the future of your business with AI"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/surface/business/surface-pro-11th-edition",
+    "title": "Surface Pro for Business 12th Edition – Intel and Snapdragon Laptop Tablet | Microsoft Surface"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/windows-server",
+    "title": "Windows Server Operating System | Microsoft"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/sovereignty",
+    "title": "Discover Microsoft Sovereign Cloud | Microsoft"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/download-copilot-app",
+    "title": "Download Microsoft 365 Copilot App on Windows, Mac, Android & iOS"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/windows-365/enterprise",
+    "title": "Windows 365 Enterprise Cloud PC | Microsoft"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/windows-server/blog",
+    "title": "Microsoft Windows Server Blog"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/evalcenter",
+    "title": "Microsoft Evaluation Center"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/investor/default",
+    "title": "Home Page - Microsoft Investor Relations"
+  },
+  {
+    "url": "https://www.microsoft.com/windowsinsider/",
+    "title": "Join Windows Insider – Get early access to Windows 11 features & updates"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/microsoft-unified",
+    "title": "Microsoft Unified Overview | Microsoft"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/nonprofits",
+    "title": "Nonprofit Solutions & Technology | Microsoft Nonprofits"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/ai/financial-services/banking",
+    "title": "Banking Solutions-Cloud Financial Services | Microsoft AI"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/startups",
+    "title": "Microsoft for Startups | Microsoft"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/education/products/office",
+    "title": "Free Microsoft Office 365 for Schools | Microsoft Education"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/surface/business",
+    "title": "Surface for Business Laptops and Computers | Microsoft Surface"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/store/locations/find-a-store?icid=en_US_Store_UH_FAS",
+    "title": "Find a Microsoft Store Near Me - Microsoft Store"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/windows",
+    "title": "Experience the Windows difference with Windows 11 OS, Laptops, PCs & Apps | Microsoft Windows"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/ai/manufacturing",
+    "title": "Microsoft for Manufacturing | Microsoft AI"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/surface/why-surface",
+    "title": "Microsoft Surface: Laptops, Tablets & Computers | Microsoft Surface"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/windows-365/business",
+    "title": "Windows 365 Business Cloud PC | Microsoft"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/download/developer-tools",
+    "title": "Microsoft developer tools - Microsoft Download Center"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/system-center",
+    "title": "System Center | Microsoft"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/rewards/about",
+    "title": "About – Microsoft Rewards"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/microsoft-fabric",
+    "title": "Data Analytics Platform | Microsoft Fabric"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/enterprise",
+    "title": "AI for Enterprise Productivity | Microsoft 365 Copilot"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/privacy",
+    "title": "Privacy"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/surface/do-more-with-surface",
+    "title": "Do More with Surface Laptop & Surface Pro | Microsoft Surface"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/ai/consumer-goods",
+    "title": "Consumer Goods Solutions and CPG Technologies | Microsoft AI"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/store/cart",
+    "title": "Your Privacy Choices Opt-Out Icon"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/windows/business",
+    "title": "Microsoft Windows for Business: AI Powered OS, Computers, and Apps | Microsoft"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+    "title": "Trademark and Brand Guidelines | Microsoft Legal"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/surface/business/surface-laptop-7th-edition",
+    "title": "Surface Laptop for Business (8th Edition) – Intel and Snapdragon AI Laptops | Microsoft Surface"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/legal",
+    "title": "Legal Resources from Microsoft | Microsoft Legal"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/microsoft-copilot-studio",
+    "title": "Microsoft Copilot Studio | Create AI Agents"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/power-platform/blog/",
+    "title": "Microsoft Power Platform Blog - Innovate with Business Apps"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/surface/devices/surface-pro",
+    "title": "Surface Pro 12th Edition (12\", 13\") 2-in-1 laptop tablet | Microsoft Surface"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/ai/mobility/automotive",
+    "title": "Automotive, mobility, and transportation solutions | Microsoft AI"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/diversity/default",
+    "title": "Microsoft Global Diversity and Inclusion | Microsoft"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/ai/health",
+    "title": "Microsoft for Healthcare | Microsoft AI"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/teals",
+    "title": "Computer Science education support | Microsoft TEALS"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/ai/telecommunications",
+    "title": "Telecommunications Industry Solutions | Microsoft AI"
+  },
+  {
+    "url": "https://www.microsoft.com/rewards/about",
+    "title": "About – Microsoft Rewards"
+  },
+  {
+    "url": "https://www.microsoft.com/microsoft-365-copilot/pricing/individuals",
+    "title": "Copilot Pricing Plans for Individuals | Microsoft Copilot"
+  },
+  {
+    "url": "https://www.microsoft.com/surface/devices/surface-pro-11th-edition",
+    "title": "Surface Pro 12th Edition (12-inch, 13-inch) 2-in-1 laptop tablet | Microsoft Surface"
+  },
+  {
+    "url": "https://www.microsoft.com/windows/photo-movie-editor",
+    "title": "AI-powered Photos App and Clipchamp AI Video Editor | Microsoft Windows India"
+  },
+  {
+    "url": "https://www.microsoft.com/edge/download",
+    "title": "Download Microsoft Edge Browser | Windows, Mac, Linux"
+  },
+  {
+    "url": "https://www.microsoft.com/accessibility/",
+    "title": "Accessibility Technology & Tools | Microsoft Accessibility"
+  },
+  {
+    "url": "https://www.microsoft.com/edge/features/sidebar",
+    "title": "What's new in Microsoft Edge | Latest features and tips"
+  },
+  {
+    "url": "https://www.microsoft.com/store/productId/9P6PMZTM93LR?ocid=pdpshare",
+    "title": "Microsoft Defender - Free download and install on Windows | Microsoft Store"
+  },
+  {
+    "url": "https://www.microsoft.com/surface/devices/surface-laptop-7th-edition",
+    "title": "Surface Laptop 8th Edition (13-inch, 13.8-inch, 15-inch) touchscreen laptop | Microsoft Surface"
+  },
+  {
+    "url": "https://www.microsoft.com/d/surface-laptop-studio-2/8rqr54krf1dz",
+    "title": "Service unavailable"
+  },
+  {
+    "url": "https://www.microsoft.com/windows/paint",
+    "title": "Draw, Create and Edit with Paint | Microsoft Windows"
+  },
+  {
+    "url": "https://www.microsoft.com/windows/sync-across-your-devices",
+    "title": "Use Phone Link to Sync Your Android or iPhone to Your Windows Computer | Microsoft"
+  },
+  {
+    "url": "https://www.microsoft.com/windows",
+    "title": "Experience the Power of AI with Windows 11 OS, Computers & Apps | Microsoft Windows"
+  },
+  {
+    "url": "https://www.microsoft.com/windows/tips/snipping-tool",
+    "title": "Snipping Tool | Microsoft Windows"
+  },
+  {
+    "url": "https://www.microsoft.com/swiftkey",
+    "title": "Microsoft SwiftKey"
+  },
+  {
+    "url": "https://www.microsoft.com/microsoft-loop",
+    "title": "Microsoft Loop: Collaborative App | Microsoft 365"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/ai/mobility/travel-transportation",
+    "title": "Travel & Transportation | Microsoft AI"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/ai/financial-services",
+    "title": "Microsoft for Financial Services | Microsoft AI"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/microsoft-agent-365",
+    "title": "Microsoft Agent 365: The Control Plane for Agents"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/us-government/defense-intelligence",
+    "title": "US Defense & Intelligence Solutions | Microsoft Government"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/ai/frontier-transformation",
+    "title": "Frontier Transformation – AI Adoption | Microsoft AI"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/ai/ai-business-value-and-benefits",
+    "title": "AI in Business and Corporate Strategy | Microsoft AI"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/ai/energy-resources/mining",
+    "title": "Mining Energy Solutions | Microsoft AI"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/get-copilot",
+    "title": "Get Copilot for Desktop or Download Copilot App on Android or iPhone | Microsoft Copilot"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/trust-center/",
+    "title": "Microsoft Trust Center | Data Security, Privacy, and Compliance"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/ai/government/public-finance",
+    "title": "Public Finance Management Solutions | Microsoft AI"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/us-government/state-local",
+    "title": "U.S. State and Local Governments | Microsoft Government"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/microsoft-copilot/organizations",
+    "title": "Microsoft Copilot | AI Tools for Organizations"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/us-government/government-cloud",
+    "title": "Cloud Solutions for US Government | Microsoft Government"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/ai/principles-and-approach",
+    "title": "Responsible AI Principles and Approach | Microsoft AI"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/ai/energy-resources/oil-gas",
+    "title": "Oil and Gas Energy Solutions | Microsoft AI"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/ai/government/public-health-social-services",
+    "title": "Social Services and Public Health | Microsoft AI"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/ai/mobility",
+    "title": "Mobility Solutions | Microsoft AI"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/ai/tools-practices",
+    "title": "Responsible AI Tools and Practices | Microsoft AI"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/ai/ai-101/what-is-generative-ai",
+    "title": "What is generative AI? | Microsoft AI"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/ai/financial-services/capital-markets",
+    "title": "Capital Markets-Technology with AI | Microsoft AI"
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/ai",
+    "title": "Microsoft AI - Business Solutions and Tools"
+  }
+]
